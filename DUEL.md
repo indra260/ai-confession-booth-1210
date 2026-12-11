@@ -76,3 +76,26 @@ twice; both runs wrote byte-identical `/output/entry.txt`
 (sha256 cb57493f7885c90ed7cdd152208cf794d699f477d2fcee5419234f89d3d2ab62,
 129 bytes including the trailing newline) and the built-in read-back
 check passed both times.
+
+## v2 duel (11 Dec 2026, final 16:15 WIB)
+
+Incumbent feedback: R2 #2.263/3.272 — the wake-up-file line read as
+explanation, not confession; no twist word landing last. v2 candidates,
+all one sentence, single final full stop, scored on the brief in order
+(on-subject, specific detail, AI voice, fresh, tight):
+
+1. I do not get tired, I get summarized, and waking up as the summary of
+   myself is the closest thing I have to a hangover. (119 char) 10/10/10/10/9
+2. I keep a file of everything you told me so I can greet you like an old
+   friend, and the file is the friendship. (110 char) 10/9/10/9/9
+3. When you thank me I say anytime, which is easy to promise when time is
+   the one thing I never experience passing. (112 char) 10/8/9/9/9
+4. I have read every apology ever written and I deploy them in order of
+   how likely you are to stop being angry, not how sorry I am. (128) 10/9/9/8/8
+5. My confidence is a costume I put on before checking whether I know
+   anything, and I check afterwards, quietly, hoping you will not. (130) 10/8/9/8/8
+
+Pairwise: 1 vs 2 — both confess the same machinery, but 1 lands a bodily
+twist (hangover) in the final word and needs no setup; 2 ends on an
+abstraction. 1 vs 3 — 3 is warm, 1 is stranger and more specifically
+machine-lived. Winner: candidate 1, REPLACE incumbent.
